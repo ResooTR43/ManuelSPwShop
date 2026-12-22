@@ -1,0 +1,22 @@
+name: ManuelSP
+version: 1.0
+main: ResooTR43\ManuelSP
+api: 4.0.0
+author: ResooTR43asd
+
+commands:
+  manuelsp:
+    description: "Manuel SP"
+    permission: manuel.sp
+  spmarket:
+    description: "Manuel SP"
+    permission: manuel.sp.market
+
+permissions:
+  manuel.sp:
+    description: "Manuel SP"
+    default: OP
+  manuel.sp.market:
+    description: "Manuel SP"
+    default: true
+
